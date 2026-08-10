@@ -1,0 +1,10 @@
+{
+  "main_result": {
+    "paper_ecsg_auc": 0.886,
+    "reproduced_ecsg_auc": 0.885907586970365,
+    "paper_ecsg_f1": 0.752,
+    "reproduced_ecsg_f1": 0.7549609140108238
+  },
+  "best_base_model": "Roost",
+  "interpretation": "The ECSG ensemble closely reproduces the reported Materials Project result, although individual base-model scores differ from the paper."
+}

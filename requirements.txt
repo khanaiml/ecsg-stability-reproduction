@@ -1,0 +1,16 @@
+# Primary notebook environment used for the independent Magpie reproduction.
+# The notebook creates a separate Python 3.8 environment for the released
+# ECCNN/Roost/ECSG checkpoints.
+
+numpy==2.0.2
+pandas==2.3.3
+scikit-learn==1.6.1
+xgboost==3.2.0
+matminer==0.10.1
+pymatgen==2026.5.4
+torch==2.10.0
+matplotlib>=3.9
+tqdm>=4.66
+joblib>=1.4
+gdown>=6.1.0
+uv>=0.12

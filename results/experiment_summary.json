@@ -1,0 +1,25 @@
+{
+  "paper": "Predicting thermodynamic stability of inorganic compounds using ensemble machine learning based on electron configuration",
+  "doi": "10.1038/s41467-024-55525-y",
+  "dataset": "MP_all.csv",
+  "dataset_sha256": "605aceb02ad77068bf06214e757fafd701bcac6b400d484b80a1edeeb99f806e",
+  "split_seed": 123,
+  "train_samples": 76512,
+  "test_samples": 8502,
+  "magpie_independent_metrics": {
+    "Accuracy": 0.7706422018348624,
+    "Precision": 0.7335234474017744,
+    "Recall": 0.6761098130841121,
+    "F1": 0.7036474164133738,
+    "NPV": 0.7925551814440703,
+    "Specificity": 0.8343836155966916,
+    "FNR": 0.32389018691588783,
+    "ROC-AUC": 0.8497752813124602,
+    "AUPR": 0.7787793704304953,
+    "Average Precision": 0.7788652647820091,
+    "TN": 4237,
+    "FP": 841,
+    "FN": 1109,
+    "TP": 2315
+  }
+}

@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: "If you use this reproduction repository, please cite this software and the original ECSG paper."
+title: "ECSG Thermodynamic Stability Prediction: Reproduction"
+type: software
+authors:
+  - family-names: "Khan"
+    given-names: "Abdullah"
+version: 1.0.0
+date-released: 2026-08-10
+
+references:
+  - type: article
+    title: "Predicting thermodynamic stability of inorganic compounds using ensemble machine learning based on electron configuration"
+    year: 2025
+    journal: "Nature Communications"
+    doi: "10.1038/s41467-024-55525-y"

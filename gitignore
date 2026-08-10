@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.python-version
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+xgb171-env/
+ecsg-author-env/
+
+# Large / third-party pretrained checkpoints
+*.pth
+*.pth.tar
+*.pt
+*.ckpt
+*.pkl
+ecsg-pretrained-mp/
+
+# Cloned upstream repository
+ECSG/
+
+# Temporary outputs and archives
+*.zip
+*.tar
+*.tar.gz
+*.tmp
+*.log
+
+# Kaggle / notebook working files
+.virtual_documents/
+
+# OS / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
