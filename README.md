@@ -123,19 +123,48 @@ Roost receives the largest coefficient in the released stacker. These values are
 
 ```text
 ecsg-stability-reproduction/
+│
 ├── README.md
 ├── REPRODUCIBILITY.md
 ├── requirements.txt
 ├── CITATION.cff
-├── notebooks/
-│   └── ecsg_thermodynamic_stability_reproduction.ipynb
+├── LICENSE
+├── .gitignore
+│
+├── ecsg_thermodynamic_stability_reproduction.ipynb
+│
 ├── report/
-│   └── ecsg_reproduction_report.pdf
+│   ├── ecsg_reproduction_report.pdf
+│
+├── data/
+│   ├── mp_train_seed123.csv
+│   ├── mp_test_seed123.csv
+│   └── features/
+│       ├── magpie_train_seed123.npz
+│       └── magpie_test_seed123.npz
+│
+├── models/
+│   └── magpie_xgboost_modern.json
+│
 └── results/
     ├── figures/
+    │   ├── class_distribution.png
+    │   ├── roc_curves_all_models.png
+    │   ├── precision_recall_curves_all_models.png
+    │   ├── ecsg_confusion_matrix.png
+    │   ├── ecsg_meta_model_coefficients.png
+    │   └── paper_vs_reproduced_*.png
+    │
     ├── tables/
-    ├── predictions/
-    └── json/
+    │   ├── paper_vs_reproduction.csv
+    │   └── reproduction_summary_for_report.csv
+    │
+    ├── ecsg_meta_model.json
+    ├── experiment_summary.json
+    ├── report_summary.json
+    ├── magpie_independent_predictions.csv
+    ├── released_checkpoint_metrics.csv
+    └── released_checkpoint_predictions.csv
 ```
 
 The `report/` PDF can be added after the final notebook figures and tables are exported.
@@ -200,7 +229,3 @@ Standalone base-model results show larger differences from the paper. ECCNN is s
 If you use this reproduction repository, please cite it using the metadata in [`CITATION.cff`](CITATION.cff).
 
 The original ECSG paper should also be cited whenever its model, data, or released checkpoints are used.
-
-## License
-
-A repository license will be provided separately. The original ECSG code, datasets, pretrained models, and paper remain subject to their respective licenses and terms.
